@@ -1,6 +1,6 @@
 import json
 from pathlib import Path
-from urllib.parse import urlpars
+from urllib.parse import urlparse
 
 FILE = Path("bookmarks.json")
 
